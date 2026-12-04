@@ -17,5 +17,6 @@ This repository is a weekly log of the work completed in ENGR 395, and the purpo
 | Week 11  | MVP work including battery and camera module  |
 | Week 12  | MVP Validation  |
 | Week 13  | Final report work and stakeholder connection  |
+| Week 15  | Final presentation  |
 
 
